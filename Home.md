@@ -1,7 +1,7 @@
-Welcome to the VOKA wiki!
-I'm sorry to tell you, but I'm not able to write this Wiki in English at the moment.
-When I've finished the German version, I'll try to translate the Wiki.
-Please understand!
+# Welcome to the VOKA wiki!
+# I'm sorry to tell you, but I'm not able to write this Wiki in English at the moment.
+# When I've finished the German version, I'll try to translate the Wiki.
+# Please understand!
 
 
 ***
