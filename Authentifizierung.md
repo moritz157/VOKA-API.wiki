@@ -1,9 +1,10 @@
-#Request
+#Authentifizierung
+##Request
 Eine Authentifizierung erfolgt durch einen **HTTP-POST** Request auf `http://moritz157.bplaced.net/vok/secure/auth.php`
 Hierzu müssen entsprechende htaccess-Nutzerdaten mitgegeben werden.
 Zudem werden die POST-Parameter "user" und "pass" benötigt, mit denen sich der Benutzer im System anmeldet.
 
-#Response
+##Response
 Die Antwort des Servers erfolgt in JSON. **AUßER DIE htacces-ANMELDUNG WAR NICHT ERFOLGREICH**
 
 Bei erfolgreicher Anmeldung wird eine **session-id** ausgegeben, welche bei späteren Anfragen zur Authentifizierung benötigt wird. Die **session-id** ist nach Ausgabe **2h** gültig.
@@ -16,7 +17,7 @@ Ein Fehler ist folgendermaßen aufgebaut:
 
 `{"err":"**YOUR ERRORCODE**"}`
 
-#Fehlercodes
+##Fehlercodes
 Falsche Parameter:
 `{"err":""Invalid parameters"}`
 
