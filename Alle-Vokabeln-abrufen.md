@@ -1,4 +1,3 @@
-#Abrufen aller Vokabeln
 ##Request
 Nötig ist ein HTTP-POST Request auf `http://moritz157.bplaced.net/vok/secure/getVok.php` mit dem POST-Parameter "session-id", welcher die vorher erhaltene session-id enthält.
 
