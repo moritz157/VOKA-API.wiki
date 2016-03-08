@@ -1,5 +1,5 @@
 ##Request
-Nötig ist ein HTTP-POST Request auf `http://moritz157.bplaced.net/vok/secure/getVok.php` mit dem POST-Parameter "session-id", welcher die vorher erhaltene session-id enthält.
+Nötig ist ein HTTP-POST Request auf `http://moritz157.bplaced.net/vok/secure/webVOKA/getVok.php` mit dem POST-Parameter "session-id", welcher die vorher erhaltene session-id enthält.
 
 ##Response
 Als Antwort vom Server kommt eine JSON-Liste mit allen Vokabeln der Datenbank.
