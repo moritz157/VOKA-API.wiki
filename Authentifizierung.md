@@ -1,5 +1,5 @@
 ##Request
-Eine Authentifizierung erfolgt durch einen **HTTP-POST** Request auf `http://moritz157.bplaced.net/vok/secure/auth.php`
+Eine Authentifizierung erfolgt durch einen **HTTP-POST** Request auf `http://moritz157.bplaced.net/vok/secure/webVOKA/auth.php`
 Hierzu müssen entsprechende htaccess-Nutzerdaten mitgegeben werden.
 Zudem werden die POST-Parameter "user" und "pass" benötigt, mit denen sich der Benutzer im System anmeldet.
 
