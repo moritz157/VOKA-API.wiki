@@ -1,4 +1,3 @@
-#Authentifizierung
 ##Request
 Eine Authentifizierung erfolgt durch einen **HTTP-POST** Request auf `http://moritz157.bplaced.net/vok/secure/auth.php`
 Hierzu müssen entsprechende htaccess-Nutzerdaten mitgegeben werden.
